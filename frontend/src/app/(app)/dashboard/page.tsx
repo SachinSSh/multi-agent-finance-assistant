@@ -394,7 +394,7 @@ export default function Home() {
                 </div>
               )}
 
-              {response.metrics && response.metrics.total_latency && (
+              {Boolean(response.metrics?.total_latency) && (
                 <div className="mt-6 pt-4 border-t border-slate-100">
                   <h4 className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Metrics</h4>
                   <div className="text-sm text-slate-600 flex justify-between">
