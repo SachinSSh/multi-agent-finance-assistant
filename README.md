@@ -5,7 +5,7 @@
 
 A sophisticated multi-source, multi-agent finance assistant that delivers spoken market briefs via a Next.js web app with advanced RAG capabilities
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
@@ -34,7 +34,7 @@ A sophisticated multi-source, multi-agent finance assistant that delivers spoken
           └─────────────┴─────────────┴───────────────┘
 
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.9+
@@ -70,7 +70,7 @@ cd frontend
 pnpm dev
 ```
 
-## 🤖 Agent Implementation Details
+## Agent Implementation Details
 
 ### 1. API Agent (FastAPI + Yahoo Finance/AlphaVantage)
 - **Frameworks**: FastAPI, yfinance, alpha_vantage
@@ -103,7 +103,7 @@ pnpm dev
 - **Features**: Speech-to-text, text-to-speech, audio processing
 - **Endpoints**: `/api/stt`, `/api/tts`, `/api/voice-chat`
 
-## 🔄 Data Pipeline
+## Data Pipeline
 
 ### Ingestion Pipeline
 1. **Market Data**: AlphaVantage/Yahoo Finance APIs → Redis cache
@@ -119,7 +119,7 @@ pnpm dev
 5. **Synthesis**: Data + Analysis → LLM → Natural language brief
 6. **Voice Output**: Text → ElevenLabs TTS → Audio response
 
-## 🎯 Use Case Implementation
+## Use Case Implementation
 
 ### Morning Market Brief Example
 
@@ -137,7 +137,7 @@ pnpm dev
 
 **System Response**: *"Today, your Asia tech allocation is 22% of AUM, up from 18% yesterday. TSMC beat estimates by 4%, Samsung missed by 2%. Regional sentiment is neutral with a cautionary tilt due to rising yields."*
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Core Frameworks
 - **Orchestration**: FastAPI, Uvicorn
@@ -153,7 +153,7 @@ pnpm dev
 - **Voice**: ElevenLabs, OpenAI Whisper
 - **MCPs**: SEC EDGAR MCP, Financial Data MCP
 
-## 📊 Performance Benchmarks
+## Performance Benchmarks
 
 ### Latency Metrics
 - **Voice-to-Voice**: < 5 seconds end-to-end
@@ -167,7 +167,7 @@ pnpm dev
 - **Market Data Freshness**: < 15min delay
 - **Synthesis Quality**: GPT-4 powered narratives
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 ```bash
@@ -203,7 +203,7 @@ AGENT_CONFIG = {
 }
 ```
 
-## 🧪 Testing
+## Testing
 
 ### Unit Tests
 ```bash
@@ -228,7 +228,7 @@ curl -X POST "http://localhost:8000/api/market-brief" \
 python scripts/test_voice.py
 ```
 
-## 🚀 Deployment
+## Deployment
 
 ### Local Development
 ```bash
@@ -255,7 +255,7 @@ docker push your-registry/finance-assistant
 3. Set environment variables in Streamlit dashboard
 4. Deploy with one click
 
-## 📈 Monitoring & Analytics
+## Monitoring & Analytics
 
 ### Health Checks
 - **Agent Status**: `/health` endpoints for all services
@@ -267,7 +267,7 @@ docker push your-registry/finance-assistant
 - **Error Rates**: Failed requests and retries
 - **Resource Usage**: CPU, memory, disk utilization
 
-## 🔒 Security & Privacy
+## Security & Privacy
 
 ### API Security
 - **Authentication**: JWT tokens for service communication
@@ -279,7 +279,7 @@ docker push your-registry/finance-assistant
 - **API Keys**: Environment variables, never logged
 - **User Data**: No persistent storage of personal information
 
-## 🤝 Contributing
+## Contributing
 
 ### Development Workflow
 1. Fork repository
@@ -293,7 +293,7 @@ docker push your-registry/finance-assistant
 - **Testing**: Minimum 80% coverage
 - **CI/CD**: All tests must pass
 
-## 📚 Documentation
+## Documentation
 
 ### API Documentation
 - Interactive docs available at `/docs` (FastAPI auto-generated)
@@ -303,7 +303,7 @@ docker push your-registry/finance-assistant
 - System design document in `/docs/architecture.md`
 - Agent interaction diagrams in `/docs/diagrams/`
 
-## 🐳 Docker Configuration
+## Docker Configuration
 
 ### Multi-Stage Build
 - **Development**: Hot reloading, debug tools
@@ -315,7 +315,7 @@ docker push your-registry/finance-assistant
 - **Database**: Redis and SQLite containers
 - **Monitoring**: Prometheus and Grafana (optional)
 
-## 🌟 Advanced Features
+## Advanced Features
 
 ### Fallback Mechanisms
 - **Confidence Thresholds**: Voice clarification when uncertain
@@ -327,7 +327,7 @@ docker push your-registry/finance-assistant
 - **Text Interface**: Traditional chat interface
 - **Visual Dashboard**: Real-time charts and metrics
 
-## 📋 Roadmap
+## Roadmap
 
 ### Phase 1 (Current)
 - ✅ Core agent implementation
@@ -344,7 +344,7 @@ docker push your-registry/finance-assistant
 - ⏳ Advanced ML models
 - ⏳ Enterprise features
 
-## 🏆 Demo & Results
+## Demo & Results
 
 ### Live Demo
 **Deployed URL**: [https://finance-assistant.streamlit.app](https://finance-assistant.streamlit.app)
@@ -362,17 +362,7 @@ docker push your-registry/finance-assistant
 
 ---
 
-## 📞 Support
-
-For technical support or questions:
-- **Issues**: GitHub Issues tracker
-- **Documentation**: `/docs` directory
-- **Contact**: [your-email@domain.com]
-
-## 📄 License
-
-This project is licensed under the _ - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-*Built with ❤️ using open-source technologies*
+*Built with using open-source technologies*
